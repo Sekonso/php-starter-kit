@@ -1,0 +1,84 @@
+.form-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: var(--color-surface);
+    box-shadow: var(--shadow-md);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+    font-family: var(--font-family-base);
+    color: var(--color-text);
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    color: var(--color-text);
+    margin-bottom: 1.5rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.input-group label {
+    font-weight: 500;
+    color: var(--color-text-light);
+    margin-bottom: 0.5rem;
+}
+
+.input-group input {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.75rem;
+    transition: border var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input-group input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-focus);
+    outline: none;
+}
+
+.input-group select {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.75rem;
+    background: var(--color-background);
+    transition: border var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input-group select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-focus);
+    outline: none;
+}
+
+.sub-input-group {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.sub-input-group select {
+    flex: 1;
+}
+
+.sub-input-group input[type="number"] {
+    width: 80px;
+}
+
+
+.input-error {
+    color: var(--color-danger);
+    font-size: 0.875rem;
+}

@@ -1,0 +1,5 @@
+<?php
+
+$helloWorld = function () {
+    echo '';
+};

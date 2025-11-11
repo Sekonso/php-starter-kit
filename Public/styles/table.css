@@ -1,0 +1,33 @@
+.table-wrapper {
+    border-radius: var(radius-md);
+    overflow-x: auto;
+}
+
+.table {
+    font-size: 0.95rem;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table thead {
+    background: var(--color-secondary);
+}
+
+.table th,
+.table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.table th {
+    font-weight: 600;
+    color: white;
+    white-space: nowrap;
+}
+
+.table td {
+    background: var(--color-surface);
+    color: var(--color-text);
+    vertical-align: top;
+}
